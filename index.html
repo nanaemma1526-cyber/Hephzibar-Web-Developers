@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hephzibar Web Developers | Websites that bring you customers</title>
+<title>Hephzibar Web Developers | Your business, online and open for customers </title>
 <meta name="description" content="Hephzibar Web Developers builds fast, mobile-friendly websites for businesses, brands and events. Ghana, working worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,8 +53,11 @@ h2.t::after{content:"";display:block;width:54px;height:4px;background:var(--gold
 label{display:block;font-weight:500;font-size:.9rem;margin-top:12px}
 input,select,textarea{font:inherit;width:100%;padding:11px;border:1px solid #c5cee2;border-radius:6px;background:#fff;margin-top:4px}
 .sum{background:var(--navy);color:#fff;padding:40px 18px 20px}.sum .in{max-width:1080px;margin:auto}
-.srow{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #ffffff2e;text-decoration:none}
-.srow b{font-family:Sora,sans-serif;min-width:170px}.srow span{flex:1;color:#c9d4ef}.srow i{color:var(--gold);font-style:normal;font-size:1.4rem}.srow:hover b{color:var(--gold)}
+.srow{display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid #ffffff2e;text-decoration:none}
+.srow b{grid-column:1;font-family:Sora,sans-serif}
+.srow span{grid-column:1;color:#c9d4ef;font-size:.92rem}
+.srow i{grid-column:2;grid-row:1/span 2;color:var(--gold);font-style:normal;font-size:1.4rem}
+.srow:hover b{color:var(--gold)}
 .copy{text-align:center;color:#c9d4ef;font-size:.9rem;margin-top:22px}
 [data-d]{opacity:0;transition:opacity .8s ease,transform .8s ease}
 [data-d=l]{transform:translateX(-60px)}[data-d=r]{transform:translateX(60px)}[data-d=u]{transform:translateY(50px)}[data-d=d]{transform:translateY(-50px)}
@@ -78,7 +81,7 @@ input,select,textarea{font:inherit;width:100%;padding:11px;border:1px solid #c5c
 <script>
 /* ===== EDIT THIS SECTION ===== */
 const B={
- name:'Hephzibar Web Developers', tagline:'Websites that bring you customers.', place:'Ghana, working worldwide',
+ name:'Hephzibar Web Developers', tagline:'Your business, online and open for customers.', place:'Ghana, working worldwide',
  wa:'233591299016', email:'nanaemma1526@gmail.com',
  photo:'PT_5.jpg', photoName:'',   // add your name here to show it under your photo
  copy:'\u00A9 2026 Hephzibar Web Developers. All rights reserved.'
