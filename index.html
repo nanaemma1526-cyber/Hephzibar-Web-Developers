@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hephzibar Web Developers | Your business, online and open for customers </title>
+<title>Hephzibar Web Developers | Websites that bring you customers</title>
 <meta name="description" content="Hephzibar Web Developers builds fast, mobile-friendly websites for businesses, brands and events. Ghana, working worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,6 +48,10 @@ h2.t::after{content:"";display:block;width:54px;height:4px;background:var(--gold
 .frm iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0}
 .shield{position:absolute;inset:0;background:transparent;z-index:2}.shield span{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#0b1f4acc;color:#fff;font-size:.78rem;padding:4px 12px;border-radius:12px}
 .pt{color:var(--mut)}
+.nm{margin-top:12px;line-height:1.4}.nm b{font-family:Sora,sans-serif}.nm span{color:var(--mut)}
+.sp{margin-top:56px}.biz{max-width:760px;margin-top:14px}
+.cta{background:var(--navy);color:#fff;border-radius:10px;padding:32px 20px;text-align:center;margin-top:56px;border-bottom:5px solid var(--gold)}.cta p{color:#c9d4ef;margin:6px 0 16px}
+
 .ct{list-style:none;padding:0;display:grid;gap:10px;margin:18px 0}.ct li{background:#fff;border:1px solid var(--line);padding:12px 14px;border-radius:6px}.ct a{font-weight:700;color:var(--navy2)}
 .two{display:grid;gap:26px}@media(min-width:800px){.two{grid-template-columns:1fr 1fr}}
 label{display:block;font-weight:500;font-size:.9rem;margin-top:12px}
@@ -81,16 +85,14 @@ input,select,textarea{font:inherit;width:100%;padding:11px;border:1px solid #c5c
 <script>
 /* ===== EDIT THIS SECTION ===== */
 const B={
- name:'Hephzibar Web Developers', tagline:'Your business, online and open for customers.', place:'Ghana, working worldwide',
+ name:'Hephzibar Web Developers', tagline:'Websites that bring you customers.', place:'Ghana, working worldwide',
  wa:'233591299016', email:'nanaemma1526@gmail.com',
- photo:'PT_5.jpg', photoName:'',   // add your name here to show it under your photo
+ photo:'PT_5.jpg', photoName:'Emmanuel Nana Yaw Boakye Brenya', photoRole:'Web Developer',
  copy:'\u00A9 2026 Hephzibar Web Developers. All rights reserved.'
 };
-const ABOUT=`I am a web developer in Ghana who builds fast, mobile-friendly websites for small businesses, brands and events.
-
-I code each site in HTML, CSS and JavaScript, host it on GitHub Pages or Cloudflare, add Paystack payments, and set it up to be found on Google. So far I have built a bookstore for a publishing brand and an interactive wedding invitation with maps, RSVP and gift payments.
-
-My aim is simple: a professional website that works on every phone and helps you get customers.`;
+const ABOUT=`I am a web developer in Ghana who builds fast, mobile-friendly websites for small businesses, brands and events. Recently I built an online bookstore with Paystack payments and an interactive wedding invitation with maps, RSVP and gifts.`;
+const BIZ=`Hephzibar Web Developers designs and builds websites for businesses, brands and events, from simple one-page sites to online shops that take payments. Based in Ghana and working worldwide, we focus on sites that look professional, load quickly on phones and make it easy for customers to contact you.`;
+const STEPS=[['Chat','You tell us about your business and goals on WhatsApp.'],['Plan and quote','We send the plan and the price before any work starts.'],['Build','You see the site take shape and give feedback.'],['Launch','We put it online and help you get found on Google.']];
 const TOOLS=['HTML','CSS','JavaScript','GitHub','Cloudflare','Paystack','Google Search Console','Supabase'];
 const PROJECTS=[
  {name:'Principal Series',tag:'',link:'https://principal-series.nanaemma1526.workers.dev/',
@@ -122,7 +124,11 @@ const V={
   <a class="card" data-d="u" href="#projects" style="text-decoration:none"><h3>My work</h3><p class="pt">Live previews on computer and phone.</p></a>
   <a class="card" data-d="r" href="#services" style="text-decoration:none"><h3>Services</h3><p class="pt">Three packages for different needs.</p></a>
  </div></div>`,
- about:()=>`<div class="wrap"><h2 class="t" data-d="l">About me</h2><div class="about"><div data-d="l"><div class="ph">${B.photo?`<img src="${esc(B.photo)}" alt="${esc(B.name)}" onerror="this.remove()">`:''}</div>${B.photoName?`<p style="margin-top:10px;font-weight:700">${esc(B.photoName)}</p>`:''}</div><div data-d="r">${paras(ABOUT)}<h3 style="margin-top:18px">Tools I use</h3><div class="chips">${TOOLS.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></div></div>`,
+ about:()=>`<div class="wrap"><h2 class="t" data-d="l">About me</h2><div class="about"><div data-d="l"><div class="ph">${B.photo?`<img src="${esc(B.photo)}" alt="${esc(B.photoName||B.name)}" onerror="this.remove()">`:''}</div>${B.photoName?`<p class="nm"><b>${esc(B.photoName)}</b><br><span>${esc(B.photoRole||'')}</span></p>`:''}</div><div data-d="r">${paras(ABOUT)}</div></div>
+ <h2 class="t sp" data-d="l">About ${esc(B.name)}</h2><div class="biz" data-d="r">${paras(BIZ)}</div>
+ <h2 class="t sp" data-d="l">How we work</h2><div class="cards">${STEPS.map((x,i)=>`<div class="card" data-d="${['l','u','u','r'][i]}"><h3>${i+1}. ${esc(x[0])}</h3><p class="pt">${esc(x[1])}</p></div>`).join('')}</div>
+ <h2 class="t sp" data-d="l">Tools we use</h2><div class="chips" data-d="u">${TOOLS.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+ <div class="cta" data-d="u"><h3>Have a project in mind?</h3><p>Tell us about it and get a free quote.</p><a class="btn" href="${quote}" target="_blank" rel="noopener">Get a Free Quote</a></div></div>`,
  projects:()=>`<div class="wrap"><h2 class="t" data-d="l">Projects</h2><p class="lead" data-d="r">Real sites, loaded live from their links. Tap a preview to explore it, or open the full site.</p>${PROJECTS.map(p=>`<article class="proj" data-d="u"><h3>${esc(p.name)}${p.tag?`<span class="tag">${esc(p.tag)}</span>`:''}</h3><p>${esc(p.desc)}</p><p class="pt"><b>Problem it solved:</b> ${esc(p.problem)}</p><div class="pv"><div class="bz" data-d="l"><div class="frm" data-w="1280" data-h="800">${fr(p)}</div></div><div class="bz ph2" data-d="r"><div class="frm" data-w="390" data-h="780">${fr(p)}</div></div></div><a class="btn n" href="${esc(p.link)}" target="_blank" rel="noopener">View live site</a></article>`).join('')}</div>`,
  services:()=>`<div class="wrap"><h2 class="t" data-d="l">Services</h2><p class="lead" data-d="r">Every project is different, so there are no fixed prices here. We agree the price after a short chat on WhatsApp or email.</p><div class="cards">${PACKAGES.map((k,i)=>`<div class="card" data-d="${['l','u','r'][i%3]}"><h3>${esc(k.name)}</h3><ul>${k.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div><p style="margin-top:26px" data-d="u"><a class="btn" href="${quote}" target="_blank" rel="noopener">Get a Free Quote</a></p></div>`,
  contact:()=>`<div class="wrap"><h2 class="t" data-d="l">Contact</h2><div class="two"><div data-d="l"><p class="lead" style="margin-bottom:0">Tell me about your project and I will reply on WhatsApp or email.</p><ul class="ct"><li>WhatsApp: <a href="${quote}" target="_blank" rel="noopener">+${esc(B.wa.slice(0,3))} ${esc(B.wa.slice(3))}</a></li><li>Email: <a href="mailto:${esc(B.email)}">${esc(B.email)}</a></li><li>Location: ${esc(B.place)}</li>${SOCIAL.map(s=>`<li>${esc(s[0])}: <a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[1])}</a></li>`).join('')}</ul></div><form id="cf" data-d="r"><label>Your name<input id="fn" required maxlength="60" autocomplete="name"></label><label>Service you need<select id="fs">${PACKAGES.map(k=>`<option>${esc(k.name)}</option>`).join('')}<option>Not sure yet</option></select></label><label>Your message<textarea id="fm" rows="4" required maxlength="600"></textarea></label><p style="margin-top:14px"><button class="btn n" type="submit">Send on WhatsApp</button></p></form></div></div>`
