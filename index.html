@@ -1,1398 +1,474 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152d">
+  <title>Hephzibar Web Developers | Digital Solutions & Web Development in Ghana</title>
+  <meta name="description" content="Hephzibar Web Developers is a growing digital agency in Ghana creating modern websites, web applications, mobile apps and digital visibility solutions for businesses, brands and events.">
+  <meta name="keywords" content="Hephzibar Web Developers, Emmanuel web developer Ghana, web development Ghana, website design Ghana, web applications, mobile applications, SEO Ghana">
+  <meta name="author" content="Emmanuel Boakye, Founder and Lead Developer at Hephzibar Web Developers">
+  <link rel="canonical" href="https://hephzibarwebdevelopers.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hephzibar Web Developers | Digital Solutions That Move You Forward">
+  <meta property="og:description" content="Websites, web applications, mobile apps and digital visibility solutions for businesses, brands and events.">
+  <meta property="og:image" content="https://hephzibarwebdevelopers.com/HB_4.jpg">
+  <meta property="og:url" content="https://hephzibarwebdevelopers.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="L_3.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-<title>Hephzibar Web Developers | Digital Solutions in Ghana</title>
-
-<meta name="description" content="Hephzibar Web Developers is a growing digital agency in Ghana creating modern websites, web applications, mobile apps and digital visibility solutions for businesses, brands and events.">
-
-<meta name="keywords" content="Hephzibar Web Developers, Emmanuel Boakye web developer Ghana, website design Ghana, web development Ghana, mobile applications, web applications, SEO Ghana">
-
-<meta name="author" content="Emmanuel Boakye - Founder and Lead Developer">
-
-<meta name="theme-color" content="#07152d">
-
-<!-- UPDATE THIS WITH YOUR DOMAIN -->
-<link rel="canonical" href="https://YOUR-DOMAIN-HERE/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Hephzibar Web Developers | Digital Solutions That Move You Forward">
-<meta property="og:description" content="Websites, web applications, mobile apps and digital visibility solutions for businesses, brands and events.">
-<meta property="og:url" content="https://YOUR-DOMAIN-HERE/">
-<meta property="og:image" content="https://YOUR-DOMAIN-HERE/HB_4.jpg">
-
-<meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" href="L_3.jpg">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-<!-- GOOGLE STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://YOUR-DOMAIN-HERE/#organization",
-      "name": "Hephzibar Web Developers",
-      "url": "https://YOUR-DOMAIN-HERE/",
-      "logo": "https://YOUR-DOMAIN-HERE/L_3.jpg",
-      "description": "A growing digital agency creating websites, web applications, mobile applications and digital visibility solutions.",
-      "founder": {
-        "@id": "https://YOUR-DOMAIN-HERE/#founder"
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://hephzibarwebdevelopers.com/#organization",
+        "name":"Hephzibar Web Developers",
+        "url":"https://hephzibarwebdevelopers.com/",
+        "logo":"https://hephzibarwebdevelopers.com/L_3.jpg",
+        "description":"A growing digital agency creating websites, web applications, mobile applications and digital visibility solutions.",
+        "founder":{"@id":"https://hephzibarwebdevelopers.com/#founder"},
+        "areaServed":["Ghana","Worldwide"],
+        "sameAs":[]
       },
-      "areaServed": ["Ghana", "Worldwide"]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://YOUR-DOMAIN-HERE/#founder",
-      "name": "Emmanuel Boakye",
-      "jobTitle": "Founder and Lead Developer",
-      "url": "https://YOUR-DOMAIN-HERE/",
-      "worksFor": {
-        "@id": "https://YOUR-DOMAIN-HERE/#organization"
+      {
+        "@type":"Person",
+        "@id":"https://hephzibarwebdevelopers.com/#founder",
+        "name":"Emmanuel Boakye",
+        "jobTitle":"Founder and Lead Developer",
+        "url":"https://hephzibarwebdevelopers.com/",
+        "worksFor":{"@id":"https://hephzibarwebdevelopers.com/#organization"},
+        "description":"Ghana-based web developer and Electrical & Electronics Engineering student focused on practical, modern digital solutions."
       },
-      "description": "Ghana-based web developer and Electrical and Electronics Engineering student focused on practical, modern digital solutions."
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://YOUR-DOMAIN-HERE/#website",
-      "url": "https://YOUR-DOMAIN-HERE/",
-      "name": "Hephzibar Web Developers",
-      "publisher": {
-        "@id": "https://YOUR-DOMAIN-HERE/#organization"
+      {
+        "@type":"WebSite",
+        "@id":"https://hephzibarwebdevelopers.com/#website",
+        "url":"https://hephzibarwebdevelopers.com/",
+        "name":"Hephzibar Web Developers",
+        "publisher":{"@id":"https://hephzibarwebdevelopers.com/#organization"}
       }
-    }
-  ]
-}
-</script>
-
-<style>
-:root {
-  --navy: #07152d;
-  --navy2: #10294b;
-  --gold: #d7ad55;
-  --gold2: #f0d28c;
-  --white: #ffffff;
-  --paper: #f6f8fb;
-  --ink: #111a2b;
-  --muted: #697586;
-  --line: #e5eaf1;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  font-family: "DM Sans", sans-serif;
-  color: var(--ink);
-  line-height: 1.65;
-}
-
-h1, h2, h3 {
-  font-family: "Manrope", sans-serif;
-  line-height: 1.2;
-  letter-spacing: -0.03em;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-.container {
-  width: min(1160px, 92%);
-  margin: auto;
-}
-
-.section {
-  padding: 100px 0;
-}
-
-.eyebrow {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.section-head {
-  max-width: 650px;
-  margin-bottom: 45px;
-}
-
-.section-head h2 {
-  font-size: clamp(2rem, 4vw, 3.2rem);
-  margin: 15px 0;
-}
-
-.section-head p {
-  color: var(--muted);
-}
-
-.btn {
-  display: inline-block;
-  padding: 14px 23px;
-  border-radius: 40px;
-  font-weight: 700;
-  transition: 0.3s;
-}
-
-.btn-gold {
-  background: var(--gold);
-  color: var(--navy);
-}
-
-.btn-gold:hover {
-  background: var(--gold2);
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  color: white;
-  border: 1px solid #ffffff50;
-}
-
-.btn-outline:hover {
-  border-color: var(--gold);
-  color: var(--gold);
-}
-
-.btn-dark {
-  background: var(--navy);
-  color: white;
-}
-
-/* NAVIGATION */
-
-header {
-  background: rgba(7, 21, 45, 0.97);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  backdrop-filter: blur(12px);
-}
-
-.nav {
-  height: 78px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: white;
-  font-family: Manrope;
-  font-weight: 800;
-}
-
-.brand img {
-  width: 45px;
-  height: 45px;
-  object-fit: contain;
-}
-
-.brand small {
-  display: block;
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-  align-items: center;
-  color: #d9e0eb;
-  font-size: 14px;
-}
-
-.nav-links a:hover {
-  color: var(--gold);
-}
-
-.nav-cta {
-  background: var(--gold);
-  color: var(--navy) !important;
-  padding: 10px 17px;
-  border-radius: 30px;
-  font-weight: 700;
-}
-
-.menu-btn {
-  display: none;
-  background: none;
-  color: white;
-  border: none;
-  font-size: 27px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  background:
-    radial-gradient(circle at 80% 35%, #19385f, transparent 35%),
-    linear-gradient(125deg, var(--navy), #0d2548);
-  color: white;
-  padding: 100px 0;
-  overflow: hidden;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  align-items: center;
-  gap: 55px;
-}
-
-.hero h1 {
-  font-size: clamp(2.8rem, 5.5vw, 5rem);
-  margin: 20px 0;
-}
-
-.hero h1 span {
-  color: var(--gold);
-}
-
-.hero-copy {
-  color: #c4cede;
-  max-width: 600px;
-  font-size: 18px;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin: 32px 0;
-}
-
-.hero-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  color: #b8c4d5;
-  font-size: 13px;
-}
-
-.hero-tags span:before {
-  content: "✓ ";
-  color: var(--gold);
-}
-
-.hero-photo {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border-radius: 25px;
-  border: 1px solid #ffffff25;
-  box-shadow: 0 30px 70px #0005;
-}
-
-/* TRUST STRIP */
-
-.trust-strip {
-  padding: 25px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.trust-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.trust-row strong {
-  color: var(--navy);
-}
-
-/* ABOUT */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 65px;
-  align-items: center;
-}
-
-.founder-card {
-  position: relative;
-}
-
-.founder-photo {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 22px;
-}
-
-.founder-label {
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  right: 20px;
-  background: #07152dee;
-  color: white;
-  padding: 20px;
-  border-radius: 15px;
-}
-
-.founder-label strong {
-  display: block;
-  font-family: Manrope;
-}
-
-.founder-label span {
-  color: var(--gold);
-  font-size: 13px;
-}
-
-.about-text h2 {
-  font-size: clamp(2rem, 4vw, 3.1rem);
-  margin: 15px 0 22px;
-}
-
-.about-text p {
-  color: var(--muted);
-  margin-bottom: 17px;
-}
-
-.values {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin-top: 25px;
-}
-
-.value {
-  padding: 17px;
-  border: 1px solid var(--line);
-  border-radius: 15px;
-}
-
-.value b {
-  display: block;
-  font-family: Manrope;
-}
-
-.value span {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* SERVICES */
-
-.services {
-  background: var(--paper);
-}
-
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-}
-
-.service-card {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 27px 22px;
-  transition: 0.3s;
-}
-
-.service-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 50px #07152d12;
-  border-color: var(--gold);
-}
-
-.service-icon {
-  width: 48px;
-  height: 48px;
-  display: grid;
-  place-items: center;
-  background: #fff5dc;
-  color: #8b681d;
-  border-radius: 14px;
-  font-size: 23px;
-  margin-bottom: 22px;
-}
-
-.service-card h3 {
-  font-size: 18px;
-  margin-bottom: 12px;
-}
-
-.service-card p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.service-card ul {
-  list-style: none;
-  margin-top: 17px;
-  font-size: 13px;
-  color: #435066;
-}
-
-.service-card li {
-  margin: 7px 0;
-}
-
-.service-card li:before {
-  content: "• ";
-  color: var(--gold);
-}
-
-/* PROCESS */
-
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 25px;
-}
-
-.process {
-  border-top: 2px solid var(--gold);
-  padding-top: 20px;
-}
-
-.process .number {
-  color: var(--gold);
-  font-weight: 800;
-  font-size: 13px;
-}
-
-.process h3 {
-  margin: 13px 0;
-  font-size: 19px;
-}
-
-.process p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-/* PROJECTS */
-
-.projects {
-  background: var(--navy);
-  color: white;
-}
-
-.projects .section-head p {
-  color: #bdc8d8;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 25px;
-}
-
-.project-card {
-  background: #0e2548;
-  border: 1px solid #233a5c;
-  border-radius: 23px;
-  overflow: hidden;
-}
-
-.project-image {
-  height: 250px;
-  background: #132d51;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-}
-
-.project-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-content {
-  padding: 28px;
-}
-
-.project-content .type {
-  color: var(--gold);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  font-weight: 700;
-}
-
-.project-content h3 {
-  font-size: 24px;
-  margin: 12px 0;
-}
-
-.project-content p {
-  color: #bdc8d8;
-}
-
-.project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 18px 0;
-}
-
-.project-tags span {
-  border: 1px solid #344a68;
-  padding: 5px 10px;
-  border-radius: 30px;
-  font-size: 12px;
-}
-
-.project-link {
-  color: var(--gold);
-  font-weight: 700;
-}
-
-/* CLIENT PROCESS */
-
-.engage-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-  align-items: start;
-}
-
-.engage-panel {
-  background: var(--paper);
-  padding: 32px;
-  border-radius: 22px;
-}
-
-.engage-panel h3 {
-  font-size: 22px;
-  margin-bottom: 15px;
-}
-
-.engage-panel p,
-.engage-panel ul {
-  color: var(--muted);
-  margin-bottom: 14px;
-}
-
-.engage-panel ul {
-  padding-left: 20px;
-}
-
-.engage-panel li {
-  margin: 8px 0;
-}
-
-/* FAQ */
-
-.faq-list {
-  border-top: 1px solid var(--line);
-}
-
-details {
-  border-bottom: 1px solid var(--line);
-  padding: 20px 0;
-}
-
-summary {
-  font-family: Manrope;
-  font-weight: 700;
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-summary:after {
-  content: "+";
-  color: var(--gold);
-  font-size: 22px;
-}
-
-details[open] summary:after {
-  content: "−";
-}
-
-details p {
-  color: var(--muted);
-  padding-top: 13px;
-}
-
-/* CONTACT */
-
-.contact {
-  background: var(--paper);
-}
-
-.contact-box {
-  background: linear-gradient(125deg, var(--navy), #102b51);
-  color: white;
-  padding: 55px;
-  border-radius: 28px;
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.contact-box h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  margin: 15px 0;
-}
-
-.contact-box p {
-  color: #c4cede;
-}
-
-.contact-options {
-  display: grid;
-  gap: 13px;
-}
-
-.contact-option {
-  background: #ffffff12;
-  border: 1px solid #ffffff20;
-  padding: 17px 20px;
-  border-radius: 14px;
-}
-
-.contact-option small {
-  display: block;
-  color: #aebbd0;
-}
-
-.contact-option strong {
-  color: white;
-}
-
-/* FOOTER */
-
-footer {
-  background: #050f21;
-  color: #aab6c8;
-  padding: 35px 0;
-}
-
-.footer-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.footer-brand {
-  color: white;
-  font-family: Manrope;
-  font-weight: 800;
-}
-
-.footer-links {
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
-  font-size: 13px;
-}
-
-.footer-links a:hover {
-  color: var(--gold);
-}
-
-/* WHATSAPP BUTTON */
-
-.floating-wa {
-  position: fixed;
-  right: 22px;
-  bottom: 22px;
-  z-index: 80;
-  background: #20b86a;
-  color: white;
-  border-radius: 999px;
-  padding: 14px 20px;
-  font-weight: 800;
-  box-shadow: 0 10px 35px #0003;
-}
-
-/* ANIMATIONS */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity 0.7s, transform 0.7s;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: none;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:950px) {
-  .hero-grid,
-  .about-grid,
-  .engage-grid,
-  .contact-box {
-    grid-template-columns: 1fr;
+    ]
   }
+  </script>
 
-  .service-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .process-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .founder-card {
-    max-width: 450px;
-  }
-}
-
-@media(max-width:700px) {
-  .section {
-    padding: 72px 0;
-  }
-
-  .nav {
-    height: 68px;
-  }
-
-  .menu-btn {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 68px;
-    left: 0;
-    right: 0;
-    background: var(--navy);
-    padding: 25px 5%;
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .hero {
-    padding: 70px 0;
-  }
-
-  .hero h1 {
-    font-size: 2.65rem;
-  }
-
-  .service-grid,
-  .process-grid,
-  .project-grid,
-  .values {
-    grid-template-columns: 1fr;
-  }
-
-  .project-image {
-    height: 210px;
-  }
-
-  .contact-box {
-    padding: 30px 24px;
-  }
-
-  .floating-wa {
-    right: 14px;
-    bottom: 14px;
-    padding: 12px 16px;
-    font-size: 13px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-}
-</style>
+  <style>
+    :root{--navy:#07152d;--navy2:#0b2042;--gold:#d7ad55;--gold2:#f0d28c;--ink:#101a2b;--muted:#667085;--paper:#f7f8fb;--white:#fff;--line:#e6eaf1;--radius:22px;--shadow:0 20px 60px rgba(7,21,45,.10);}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
+    h1,h2,h3,h4{font-family:Manrope,sans-serif;line-height:1.15;letter-spacing:-.035em}
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1160px,92%);margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-weight:700;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:26px;height:2px;background:currentColor}
+    .section{padding:100px 0}
+    .section-head{max-width:650px;margin-bottom:46px}
+    .section-head h2{font-size:clamp(2rem,4vw,3.2rem);margin:16px 0}
+    .section-head p{color:var(--muted);font-size:1.04rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.25s;cursor:pointer}
+    .btn-gold{background:var(--gold);color:var(--navy)}
+    .btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+    .btn-outline{border-color:rgba(255,255,255,.35);color:#fff}
+    .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+    .btn-dark{background:var(--navy);color:white}
+    .btn-dark:hover{background:var(--navy2);transform:translateY(-2px)}
+    header{position:sticky;top:0;z-index:100;background:rgba(7,21,45,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff;font-family:Manrope;font-weight:800}
+    .brand img{width:44px;height:44px;object-fit:contain;border-radius:10px}
+    .brand small{display:block;color:var(--gold);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+    .nav-links{display:flex;align-items:center;gap:26px;color:#d8deea;font-size:.9rem}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:10px 17px;background:var(--gold);color:var(--navy);border-radius:999px;font-weight:700}
+    .menu-btn{display:none;background:none;border:0;color:white;font-size:1.7rem}
+    .hero{background:radial-gradient(circle at 75% 35%,#18345c 0,transparent 35%),linear-gradient(125deg,var(--navy),#0c2346);color:white;padding:95px 0 105px;overflow:hidden;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}
+    .hero h1{font-size:clamp(2.7rem,5.6vw,5rem);margin:20px 0 24px;max-width:740px}
+    .hero h1 span{color:var(--gold)}
+    .hero-copy{color:#c4cede;max-width:600px;font-size:1.12rem}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0}
+    .hero-tags{display:flex;gap:22px;flex-wrap:wrap;color:#b8c4d5;font-size:.83rem}
+    .hero-tags span:before{content:"✓";color:var(--gold);margin-right:8px;font-weight:800}
+    .hero-visual{position:relative}
+    .hero-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px;border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 80px #0005}
+    .visual-badge{position:absolute;bottom:-22px;left:-25px;background:white;color:var(--navy);padding:20px 24px;border-radius:18px;box-shadow:var(--shadow);max-width:220px}
+    .visual-badge strong{font-family:Manrope;font-size:1.1rem;display:block}
+    .visual-badge span{font-size:.83rem;color:var(--muted)}
+    .trust-strip{border-bottom:1px solid var(--line);padding:22px 0}
+    .trust-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6b7484;font-size:.9rem}
+    .trust-row strong{color:var(--navy);font-family:Manrope}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+    .founder-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);background:#e8edf4}
+    .founder-card{position:relative}
+    .founder-label{position:absolute;bottom:20px;left:20px;right:20px;background:#07152deF;color:white;padding:18px;border-radius:16px}
+    .founder-label strong{display:block;font-family:Manrope}
+    .founder-label span{color:var(--gold);font-size:.84rem}
+    .about-text h2{font-size:clamp(2rem,4vw,3.1rem);margin:16px 0 22px}
+    .about-text p{color:var(--muted);margin-bottom:18px}
+    .values{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+    .value{padding:17px;border:1px solid var(--line);border-radius:15px}
+    .value b{display:block;font-family:Manrope;margin-bottom:5px}
+    .value span{color:var(--muted);font-size:.88rem}
+    .services{background:var(--paper)}
+    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .service-card{background:white;border:1px solid var(--line);border-radius:20px;padding:28px 23px;transition:.25s}
+    .service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e0c47e}
+    .service-icon{width:48px;height:48px;display:grid;place-items:center;background:#fff5dc;color:#8b681d;border-radius:14px;font-size:1.3rem;margin-bottom:23px}
+    .service-card h3{font-size:1.15rem;margin-bottom:12px}
+    .service-card p{color:var(--muted);font-size:.92rem}
+    .service-card ul{list-style:none;margin-top:17px;font-size:.85rem;color:#435066}
+    .service-card li{margin:7px 0}
+    .service-card li:before{content:"•";color:var(--gold);font-weight:bold;margin-right:8px}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+    .process{border-top:2px solid var(--gold);padding-top:20px}
+    .process .number{color:var(--gold);font-family:Manrope;font-weight:800;font-size:.8rem}
+    .process h3{margin:13px 0;font-size:1.15rem}
+    .process p{color:var(--muted);font-size:.92rem}
+    .projects{background:var(--navy);color:white}
+    .projects .section-head p{color:#bdc8d8}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .project-card{background:#0e2548;border:1px solid #233a5c;border-radius:24px;overflow:hidden}
+    .project-image{height:250px;background:#132d51;display:grid;place-items:center;overflow:hidden}
+    .project-image img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+    .project-card:hover .project-image img{transform:scale(1.035)}
+    .project-content{padding:28px}
+    .project-content .type{color:var(--gold);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+    .project-content h3{font-size:1.5rem;margin:10px 0}
+    .project-content p{color:#bdc8d8}
+    .project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+    .project-tags span{border:1px solid #344a68;color:#d7dfeb;padding:5px 10px;border-radius:99px;font-size:.75rem}
+    .project-link{color:var(--gold);font-weight:700}
+    .project-link:hover{color:var(--gold2);text-decoration:underline}
+    .engage-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .engage-panel{background:var(--paper);padding:32px;border-radius:22px}
+    .engage-panel h3{font-size:1.35rem;margin-bottom:15px}
+    .engage-panel p{color:var(--muted);margin-bottom:14px}
+    .engage-panel ul{padding-left:20px;color:var(--muted)}
+    .engage-panel li{margin:8px 0}
+    .faq-list{border-top:1px solid var(--line)}
+    details{border-bottom:1px solid var(--line);padding:20px 0}
+    summary{font-family:Manrope;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+    summary:after{content:"+";color:var(--gold);font-size:1.3rem}
+    details[open] summary:after{content:"−"}
+    details p{color:var(--muted);padding-top:13px}
+    .contact{background:var(--paper)}
+    .contact-box{background:linear-gradient(125deg,var(--navy),#102b51);color:white;padding:55px;border-radius:28px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .contact-box h2{font-size:clamp(2rem,4vw,3rem);margin:15px 0}
+    .contact-box p{color:#c4cede}
+    .contact-options{display:grid;gap:13px}
+    .contact-option{background:#ffffff12;border:1px solid #ffffff20;padding:17px 20px;border-radius:14px}
+    .contact-option small{display:block;color:#aebbd0;font-size:.78rem}
+    .contact-option strong{color:white}
+    footer{background:#050f21;color:#aab6c8;padding:35px 0}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-brand{color:white;font-family:Manrope;font-weight:800}
+    .footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem}
+    .footer-links a:hover{color:var(--gold)}
+    .floating-wa{position:fixed;right:22px;bottom:22px;z-index:80;background:#20b86a;color:white;border-radius:999px;padding:14px 20px;font-weight:800;box-shadow:0 10px 35px #0003}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:950px){.hero-grid,.about-grid,.engage-grid,.contact-box{grid-template-columns:1fr}.hero-visual{max-width:650px}.service-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.about-grid{gap:35px}.founder-card{max-width:450px}}
+    @media(max-width:700px){.section{padding:72px 0}.nav{height:68px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:25px 5%;flex-direction:column;align-items:flex-start;border-top:1px solid #ffffff12}.nav-links.open{display:flex}.nav-cta{display:inline-block}.hero{padding:70px 0 85px}.hero-grid{gap:40px}.hero h1{font-size:2.65rem}.visual-badge{left:12px;bottom:-18px}.service-grid,.process-grid,.project-grid,.values{grid-template-columns:1fr}.project-image{height:210px}.contact-box{padding:30px 24px}.section-head{margin-bottom:32px}.floating-wa{right:14px;bottom:14px;padding:12px 16px;font-size:.85rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+  </style>
 </head>
 
 <body>
-
 <header>
-<div class="container nav">
-
-<a class="brand" href="#home">
-<img src="L_3.jpg" alt="Hephzibar Web Developers logo">
-<span>
-Hephzibar
-<small>Web Developers</small>
-</span>
-</a>
-
-<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-
-<nav class="nav-links" id="navLinks">
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#process">How We Work</a>
-<a href="#projects">Projects</a>
-<a href="#faq">FAQs</a>
-<a class="nav-cta" href="#contact">Start a Project ↗</a>
-</nav>
-
-</div>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Hephzibar Web Developers home">
+      <img src="L_3.jpg" alt="Hephzibar Web Developers logo">
+      <span>Hephzibar<small>Web Developers</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How We Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#faq">FAQs</a>
+      <a class="nav-cta" href="#contact">Start a Project ↗</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-
-<!-- HERO -->
-
 <section class="hero" id="home">
-<div class="container hero-grid">
-
-<div class="reveal">
-<span class="eyebrow">Digital Agency · Ghana & Beyond</span>
-
-<h1>
-Digital experiences that help your
-<span>business move forward.</span>
-</h1>
-
-<p class="hero-copy">
-We design and build modern websites, web applications and mobile experiences—helping businesses, brands and events stand out, connect with people and grow online.
-</p>
-
-<div class="hero-actions">
-<a class="btn btn-gold" href="#contact">Let's Build Something ↗</a>
-<a class="btn btn-outline" href="#projects">Explore Our Work</a>
-</div>
-
-<div class="hero-tags">
-<span>Mobile-first design</span>
-<span>Practical solutions</span>
-<span>Ghana-based, global outlook</span>
-</div>
-</div>
-
-<div class="reveal">
-<img class="hero-photo" src="HB_4.jpg" alt="Hephzibar Web Developers digital work">
-</div>
-
-</div>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Digital agency · Ghana & beyond</span>
+      <h1>Digital experiences that help your <span>business move forward.</span></h1>
+      <p class="hero-copy">We design and build modern websites, web applications and mobile experiences—helping businesses, brands and events stand out, connect with people and grow online.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#contact">Let’s build something ↗</a>
+        <a class="btn btn-outline" href="#projects">Explore our work</a>
+      </div>
+      <div class="hero-tags">
+        <span>Mobile-first design</span>
+        <span>Practical solutions</span>
+        <span>Ghana-based, global outlook</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <img class="hero-photo" src="HB_4.jpg" alt="Hephzibar Web Developers creative and digital work">
+      <div class="visual-badge">
+        <strong>Thoughtful design.<br>Useful technology.</strong>
+        <span>Digital solutions made with purpose.</span>
+      </div>
+    </div>
+  </div>
 </section>
-
-<!-- TRUST STRIP -->
 
 <div class="trust-strip">
-<div class="container trust-row">
-<strong>What We Help You Do</strong>
-<span>Build your online presence</span>
-<span>Reach the right audience</span>
-<span>Make digital tasks easier</span>
-<span>Turn ideas into products</span>
+  <div class="container trust-row">
+    <strong>What we help you do</strong>
+    <span>Build your online presence</span>
+    <span>Reach the right audience</span>
+    <span>Make digital tasks easier</span>
+    <span>Turn ideas into products</span>
+  </div>
 </div>
-</div>
-
-<!-- ABOUT -->
 
 <section class="section" id="about">
-<div class="container about-grid">
-
-<div class="founder-card reveal">
-<img class="founder-photo" src="PT_5.jpg" alt="Emmanuel Boakye, Founder and Lead Developer">
-<div class="founder-label">
-<strong>Emmanuel Boakye</strong>
-<span>Founder & Lead Developer</span>
-</div>
-</div>
-
-<div class="about-text reveal">
-
-<span class="eyebrow">About Hephzibar</span>
-
-<h2>A growing digital agency, built on a practical vision.</h2>
-
-<p>
-Hephzibar Web Developers is a Ghana-based digital agency focused on creating useful, attractive and accessible digital experiences. We work with businesses, individuals, brands and event organisers to bring their ideas online.
-</p>
-
-<p>
-Founded and led by Emmanuel Boakye, a web developer and Electrical & Electronics Engineering student, Hephzibar combines creative thinking with a problem-solving mindset.
-</p>
-
-<p>
-Today, projects are led hands-on by the founder, with a structure designed to grow into a wider team as the agency expands.
-</p>
-
-<p>
-Our goal is simple: understand what you need, build a solution that serves its purpose, and make the experience clear for the people who use it.
-</p>
-
-<div class="values">
-
-<div class="value">
-<b>Purpose Before Complexity</b>
-<span>Solutions designed around your real goals.</span>
-</div>
-
-<div class="value">
-<b>Quality & Clarity</b>
-<span>Responsive, thoughtful and user-friendly work.</span>
-</div>
-
-<div class="value">
-<b>Open Collaboration</b>
-<span>Clear communication through every stage.</span>
-</div>
-
-<div class="value">
-<b>Room to Grow</b>
-<span>Flexible foundations for evolving needs.</span>
-</div>
-
-</div>
-</div>
-</div>
+  <div class="container about-grid">
+    <div class="founder-card reveal">
+      <img class="founder-photo" src="PT_5.jpg" alt="Emmanuel Boakye, founder and lead developer of Hephzibar">
+      <div class="founder-label">
+        <strong>Emmanuel Boakye</strong>
+        <span>Founder & Lead Developer</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">About Hephzibar</span>
+      <h2>A growing digital agency, built on a practical vision.</h2>
+      <p>Hephzibar Web Developers is a Ghana-based digital agency focused on creating useful, attractive and accessible digital experiences. We work with businesses, individuals, brands and event organisers to bring their ideas online.</p>
+      <p>Founded and led by Emmanuel Boakye, a web developer and Electrical & Electronics Engineering student, Hephzibar combines creative thinking with a problem-solving mindset. Today, projects are led hands-on by the founder, with a structure designed to grow into a wider team as the agency expands.</p>
+      <p>Our goal is simple: understand what you need, build a solution that serves its purpose, and make the experience clear for the people who use it.</p>
+      <div class="values">
+        <div class="value"><b>Purpose before complexity</b><span>Solutions designed around your real goals.</span></div>
+        <div class="value"><b>Quality & clarity</b><span>Responsive, thoughtful and user-friendly work.</span></div>
+        <div class="value"><b>Open collaboration</b><span>Clear communication through every stage.</span></div>
+        <div class="value"><b>Room to grow</b><span>Flexible foundations for evolving needs.</span></div>
+      </div>
+    </div>
+  </div>
 </section>
-
-<!-- SERVICES -->
 
 <section class="section services" id="services">
-<div class="container">
-
-<div class="section-head reveal">
-<span class="eyebrow">What We Do</span>
-<h2>Digital services for your next stage.</h2>
-<p>
-From a professional online presence to custom digital products, we help turn your ideas into solutions people can use.
-</p>
-</div>
-
-<div class="service-grid">
-
-<article class="service-card reveal">
-<div class="service-icon">⌘</div>
-<h3>Website Design & Development</h3>
-<p>
-Professional, responsive websites that introduce your business, communicate your value and help customers reach you.
-</p>
-<ul>
-<li>Business and portfolio sites</li>
-<li>Landing pages and event websites</li>
-<li>Contact and enquiry features</li>
-</ul>
-</article>
-
-<article class="service-card reveal">
-<div class="service-icon">▣</div>
-<h3>Web Applications</h3>
-<p>
-Interactive browser-based tools and systems tailored to your workflow, service or idea.
-</p>
-<ul>
-<li>Custom interactive experiences</li>
-<li>Forms and data workflows</li>
-<li>Online business functionality</li>
-</ul>
-</article>
-
-<article class="service-card reveal">
-<div class="service-icon">▤</div>
-<h3>Mobile Applications</h3>
-<p>
-Mobile-first experiences and app concepts designed to make services accessible and convenient.
-</p>
-<ul>
-<li>App planning and interface design</li>
-<li>Mobile-friendly digital products</li>
-<li>Scalable feature development</li>
-</ul>
-</article>
-
-<article class="service-card reveal">
-<div class="service-icon">◎</div>
-<h3>SEO & Digital Visibility</h3>
-<p>
-Help your website become easier to understand, discover and share across search and digital channels.
-</p>
-<ul>
-<li>On-page SEO foundations</li>
-<li>Search Console setup support</li>
-<li>Content and visibility guidance</li>
-</ul>
-</article>
-
-</div>
-</div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Digital services for your next stage.</h2>
+      <p>From a professional online presence to custom digital products, we help turn your ideas into solutions people can use.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card reveal">
+        <div class="service-icon">⌘</div>
+        <h3>Website Design & Development</h3>
+        <p>Professional, responsive websites that introduce your business, communicate your value and help customers reach you.</p>
+        <ul><li>Business and portfolio sites</li><li>Landing pages and event websites</li><li>Contact and enquiry features</li></ul>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">▣</div>
+        <h3>Web Applications</h3>
+        <p>Interactive browser-based tools and systems tailored to your workflow, service or idea.</p>
+        <ul><li>Custom interactive experiences</li><li>Forms and data workflows</li><li>Online business functionality</li></ul>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">▤</div>
+        <h3>Mobile Applications</h3>
+        <p>Mobile-first experiences and app concepts designed to make services accessible and convenient.</p>
+        <ul><li>App planning and interface design</li><li>Mobile-friendly digital products</li><li>Scalable feature development</li></ul>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">◎</div>
+        <h3>SEO & Digital Visibility</h3>
+        <p>Help your website become easier to understand, discover and share across search and digital channels.</p>
+        <ul><li>On-page SEO foundations</li><li>Search Console setup support</li><li>Content and visibility guidance</li></ul>
+      </article>
+    </div>
+  </div>
 </section>
-
-<!-- PROCESS -->
 
 <section class="section" id="process">
-<div class="container">
-
-<div class="section-head reveal">
-<span class="eyebrow">Our Approach</span>
-<h2>Clear steps. Collaborative work.</h2>
-<p>
-We keep the process understandable, so you know what is happening and what comes next.
-</p>
-</div>
-
-<div class="process-grid">
-
-<div class="process reveal">
-<span class="number">STEP 01</span>
-<h3>Discover</h3>
-<p>We discuss your goals, audience, required features, timeline and budget.</p>
-</div>
-
-<div class="process reveal">
-<span class="number">STEP 02</span>
-<h3>Plan & Quote</h3>
-<p>We outline the scope, approach, deliverables and quotation before work begins.</p>
-</div>
-
-<div class="process reveal">
-<span class="number">STEP 03</span>
-<h3>Design & Build</h3>
-<p>We create the solution, share progress and refine it with your feedback.</p>
-</div>
-
-<div class="process reveal">
-<span class="number">STEP 04</span>
-<h3>Launch & Support</h3>
-<p>After review and approval, we help launch and discuss any ongoing support needs.</p>
-</div>
-
-</div>
-</div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our approach</span>
+      <h2>Clear steps. Collaborative work.</h2>
+      <p>We keep the process understandable, so you know what is happening and what comes next.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process reveal"><span class="number">STEP 01</span><h3>Discover</h3><p>We discuss your goals, audience, required features, timeline and budget.</p></div>
+      <div class="process reveal"><span class="number">STEP 02</span><h3>Plan & Quote</h3><p>We outline the scope, approach, deliverables and quotation before work begins.</p></div>
+      <div class="process reveal"><span class="number">STEP 03</span><h3>Design & Build</h3><p>We create the solution, share progress and refine it with your feedback.</p></div>
+      <div class="process reveal"><span class="number">STEP 04</span><h3>Launch & Support</h3><p>After review and approval, we help launch and discuss any ongoing support needs.</p></div>
+    </div>
+  </div>
 </section>
 
-<!-- PROJECTS -->
-
+<!-- PROJECTS: Static screenshots replace the slow live website previews -->
 <section class="section projects" id="projects">
-<div class="container">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Selected work</span>
+      <h2>Ideas brought to life.</h2>
+      <p>A selection of projects demonstrating practical web development, interactive design and digital experiences. More case studies will be added as the portfolio grows.</p>
+    </div>
 
-<div class="section-head reveal">
-<span class="eyebrow">Selected Work</span>
-<h2>Ideas brought to life.</h2>
-<p>
-A selection of projects demonstrating practical web development, interactive design and digital experiences. More case studies will be added as the portfolio grows.
-</p>
-</div>
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <a class="project-image" href="https://principal-series.nanaemma1526.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open Principal Series live website">
+          <img src="principal-series.jpg" alt="Principal Series online bookstore website preview" loading="lazy" decoding="async">
+        </a>
+        <div class="project-content">
+          <span class="type">E-commerce · Website</span>
+          <h3>Principal Series</h3>
+          <p>An online bookstore concept designed to present books clearly and support a straightforward digital buying experience, including Paystack payment integration.</p>
+          <div class="project-tags">
+            <span>Online bookstore</span>
+            <span>Paystack payments</span>
+            <span>Responsive design</span>
+          </div>
+          <a class="project-link" href="https://principal-series.nanaemma1526.workers.dev/" target="_blank" rel="noopener noreferrer">View Live Project ↗</a>
+          <br><a class="project-link" href="#contact">Discuss a similar project ↗</a>
+        </div>
+      </article>
 
-<div class="project-grid">
-
-<article class="project-card reveal">
-
-<div class="project-image">
-<img src="PS_1.jpg" alt="Principal Series online bookstore website preview">
-</div>
-
-<div class="project-content">
-<span class="type">E-commerce · Website</span>
-<h3>Principal Series</h3>
-
-<p>
-An online bookstore designed to present books clearly and support a straightforward digital buying experience, including Paystack payment integration.
-</p>
-
-<div class="project-tags">
-<span>Online Bookstore</span>
-<span>Paystack Payments</span>
-<span>Responsive Design</span>
-</div>
-
-<a class="project-link" href="#contact">Discuss a Similar Project ↗</a>
-</div>
-
-</article>
-
-<article class="project-card reveal">
-
-<div class="project-image">
-<img src="WH_1.jpg" alt="Wedding Hub interactive wedding invitation preview">
-</div>
-
-<div class="project-content">
-<span class="type">Events · Interactive Website</span>
-<h3>Wedding Hub</h3>
-
-<p>
-An interactive wedding invitation experience with event information, map access, RSVP functionality and a gift option in one convenient digital destination.
-</p>
-
-<div class="project-tags">
-<span>Interactive Invitation</span>
-<span>Maps & RSVP</span>
-<span>Event Information</span>
-</div>
-
-<a class="project-link" href="#contact">Discuss an Event Website ↗</a>
-</div>
-
-</article>
-
-</div>
-</div>
+      <article class="project-card reveal">
+        <a class="project-image" href="https://yaw-and-abena.nanaemma1526.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Open Wedding Hub live website">
+          <img src="wedding-hub.jpg" alt="Wedding Hub interactive wedding invitation preview" loading="lazy" decoding="async">
+        </a>
+        <div class="project-content">
+          <span class="type">Events · Interactive website</span>
+          <h3>Wedding Hub</h3>
+          <p>An interactive wedding invitation experience with event information, map access, RSVP functionality and a gift option in one convenient digital destination.</p>
+          <div class="project-tags">
+            <span>Interactive invitation</span>
+            <span>Maps & RSVP</span>
+            <span>Event information</span>
+          </div>
+          <a class="project-link" href="https://yaw-and-abena.nanaemma1526.workers.dev/" target="_blank" rel="noopener noreferrer">View Live Project ↗</a>
+          <br><a class="project-link" href="#contact">Discuss an event website ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
-
-<!-- CLIENT ENGAGEMENT -->
 
 <section class="section" id="engagement">
-<div class="container engage-grid">
-
-<div class="reveal">
-<span class="eyebrow">Working Together</span>
-
-<div class="section-head">
-<h2>Good work starts with a clear conversation.</h2>
-<p>
-Every project is different. We listen first, recommend a suitable approach and agree on the scope before development begins.
-</p>
-</div>
-
-<a class="btn btn-dark" href="#contact">Request a Quotation ↗</a>
-</div>
-
-<div class="engage-panel reveal">
-<h3>What to Expect When You Enquire</h3>
-
-<p>To help us prepare a useful response, tell us a little about:</p>
-
-<ul>
-<li>Your business, organisation or project idea</li>
-<li>What you want the website, app or solution to do</li>
-<li>Any features, examples or design preferences you have</li>
-<li>Your preferred timeline and estimated budget range</li>
-</ul>
-
-<p>
-We'll discuss the requirements, confirm what is included, and provide a quotation and next steps.
-</p>
-
-<p>
-Work begins after the scope and terms are agreed.
-</p>
-
-<p>
-<strong>Testimonials:</strong> Client feedback will be added here as genuine reviews become available. We do not publish invented testimonials.
-</p>
-
-</div>
-</div>
+  <div class="container engage-grid">
+    <div class="reveal">
+      <span class="eyebrow">Working together</span>
+      <div class="section-head">
+        <h2>Good work starts with a clear conversation.</h2>
+        <p>Every project is different. We listen first, recommend a suitable approach and agree on the scope before development begins.</p>
+      </div>
+      <a class="btn btn-dark" href="#contact">Request a quotation ↗</a>
+    </div>
+    <div class="engage-panel reveal">
+      <h3>What to expect when you enquire</h3>
+      <p>To help us prepare a useful response, tell us a little about:</p>
+      <ul>
+        <li>Your business, organisation or project idea</li>
+        <li>What you want the website, app or solution to do</li>
+        <li>Any features, examples or design preferences you have</li>
+        <li>Your preferred timeline and estimated budget range</li>
+      </ul>
+      <p>We’ll discuss the requirements, confirm what is included, and provide a quotation and next steps. Work begins after the scope and terms are agreed.</p>
+      <p><strong>Testimonials:</strong> Client feedback will be added here as genuine reviews become available. We do not publish invented testimonials.</p>
+    </div>
+  </div>
 </section>
-
-<!-- FAQ -->
 
 <section class="section" id="faq">
-<div class="container">
-
-<div class="section-head reveal">
-<span class="eyebrow">FAQs</span>
-<h2>Questions you may have.</h2>
-<p>A few helpful details before starting a project with Hephzibar.</p>
-</div>
-
-<div class="faq-list reveal">
-
-<details>
-<summary>Who do you work with?</summary>
-<p>
-We work with small businesses, entrepreneurs, professionals, brands, organisations and event organisers in Ghana and beyond.
-</p>
-</details>
-
-<details>
-<summary>Can you build more than a simple website?</summary>
-<p>
-Yes. Our services include websites, interactive web applications, mobile application projects and digital visibility support. The exact scope depends on your requirements.
-</p>
-</details>
-
-<details>
-<summary>How much does a website or app cost?</summary>
-<p>
-Pricing depends on the features, content, design, integrations and delivery timeline. We discuss your needs and provide a quotation before work starts.
-</p>
-</details>
-
-<details>
-<summary>Can you help with a domain name and launching my website?</summary>
-<p>
-Yes. Domain connection, deployment guidance and basic search-engine setup can be discussed as part of your project scope.
-</p>
-</details>
-
-<details>
-<summary>Will my website work on phones?</summary>
-<p>
-Mobile responsiveness is a core design consideration. We aim to make the experience clear and usable across phones, tablets and desktop screens.
-</p>
-</details>
-
-<details>
-<summary>Do you offer maintenance after launch?</summary>
-<p>
-Support and maintenance can be arranged based on the needs of your project. These details will be included in the agreed scope or a separate support plan.
-</p>
-</details>
-
-</div>
-</div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQs</span>
+      <h2>Questions you may have.</h2>
+      <p>A few helpful details before starting a project with Hephzibar.</p>
+    </div>
+    <div class="faq-list reveal">
+      <details><summary>Who do you work with?</summary><p>We work with small businesses, entrepreneurs, professionals, brands, organisations and event organisers in Ghana and beyond.</p></details>
+      <details><summary>Can you build more than a simple website?</summary><p>Yes. Our services include websites, interactive web applications, mobile application projects and digital visibility support. The exact scope depends on your requirements.</p></details>
+      <details><summary>How much does a website or app cost?</summary><p>Pricing depends on the features, content, design, integrations and delivery timeline. We discuss your needs and provide a quotation before work starts.</p></details>
+      <details><summary>Can you help with a domain name and launching my website?</summary><p>Yes. Domain connection, deployment guidance and basic search-engine setup can be discussed as part of your project scope.</p></details>
+      <details><summary>Will my website work on phones?</summary><p>Mobile responsiveness is a core design consideration. We aim to make the experience clear and usable across phones, tablets and desktop screens.</p></details>
+      <details><summary>Do you offer maintenance after launch?</summary><p>Support and maintenance can be arranged based on the needs of your project. These details will be included in the agreed scope or a separate support plan.</p></details>
+    </div>
+  </div>
 </section>
-
-<!-- CONTACT -->
 
 <section class="section contact" id="contact">
-<div class="container">
-
-<div class="contact-box">
-
-<div>
-<span class="eyebrow">Have an Idea?</span>
-
-<h2>Let's create something meaningful.</h2>
-
-<p>
-Tell us what you're building, what you want to achieve and how we can help. We'll get back to you to discuss the next steps.
-</p>
-
-<div style="margin-top:27px">
-<a class="btn btn-gold" href="https://wa.me/233591299016?text=Hello%20Hephzibar%20Web%20Developers%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">
-Start a WhatsApp Conversation ↗
-</a>
-</div>
-</div>
-
-<div class="contact-options">
-
-<a class="contact-option" href="mailto:nanaemma1526@gmail.com">
-<small>Email Us</small>
-<strong>Send a Project Enquiry ↗</strong>
-</a>
-
-<a class="contact-option" href="https://wa.me/233591299016" target="_blank" rel="noopener">
-<small>WhatsApp</small>
-<strong>Chat with Hephzibar ↗</strong>
-</a>
-
-<div class="contact-option">
-<small>Location & Service Area</small>
-<strong>Ghana · Working Worldwide</strong>
-</div>
-
-</div>
-</div>
-</div>
+  <div class="container">
+    <div class="contact-box reveal">
+      <div>
+        <span class="eyebrow">Have an idea?</span>
+        <h2>Let’s create something meaningful.</h2>
+        <p>Tell us what you’re building, what you want to achieve and how we can help. We’ll get back to you to discuss the next steps.</p>
+        <div style="margin-top:27px">
+          <a class="btn btn-gold" href="https://wa.me/233591299016?text=Hello%20Hephzibar%20Web%20Developers%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Start a WhatsApp conversation ↗</a>
+        </div>
+      </div>
+      <div class="contact-options">
+        <a class="contact-option" href="mailto:nanaemma1526@gmail.com"><small>Email us</small><strong>Send a project enquiry ↗</strong></a>
+        <a class="contact-option" href="https://wa.me/233591299016" target="_blank" rel="noopener"><small>WhatsApp</small><strong>Chat with Hephzibar ↗</strong></a>
+        <div class="contact-option"><small>Location & service area</small><strong>Ghana · Working worldwide</strong></div>
+      </div>
+    </div>
+  </div>
 </section>
-
 </main>
 
-<!-- FOOTER -->
-
 <footer>
-<div class="container footer-row">
-
-<div>
-<div class="footer-brand">Hephzibar Web Developers</div>
-<small>Digital solutions that move you forward.</small>
-</div>
-
-<div class="footer-links">
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
-
-<small>© <span id="year"></span> Hephzibar Web Developers. All rights reserved.</small>
-
-</div>
+  <div class="container footer-row">
+    <div>
+      <div class="footer-brand">Hephzibar Web Developers</div>
+      <small>Digital solutions that move you forward.</small>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <small>© <span id="year"></span> Hephzibar Web Developers. All rights reserved.</small>
+  </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
-
-<a class="floating-wa"
-href="https://wa.me/233591299016?text=Hello%20Hephzibar%2C%20I%27d%20like%20to%20make%20an%20enquiry."
-target="_blank"
-rel="noopener"
-aria-label="Contact Hephzibar on WhatsApp">
-WhatsApp ↗
-</a>
+<a class="floating-wa" href="https://wa.me/233591299016?text=Hello%20Hephzibar%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Contact Hephzibar on WhatsApp">WhatsApp ↗</a>
 
 <script>
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
 
-menuBtn.addEventListener("click", function() {
-  const open = navLinks.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", open);
-  menuBtn.textContent = open ? "×" : "☰";
-});
-
-navLinks.querySelectorAll("a").forEach(function(link) {
-  link.addEventListener("click", function() {
-    navLinks.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.textContent = "☰";
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? '×' : '☰';
   });
-});
 
-document.getElementById("year").textContent = new Date().getFullYear();
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰';
+  }));
 
-const observer = new IntersectionObserver(function(entries) {
-  entries.forEach(function(entry) {
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
+      entry.target.classList.add('visible');
       observer.unobserve(entry.target);
     }
-  });
-}, {threshold: 0.12});
+  }), { threshold: 0.12 });
 
-document.querySelectorAll(".reveal").forEach(function(element) {
-  observer.observe(element);
-});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
-
 </body>
 </html>
